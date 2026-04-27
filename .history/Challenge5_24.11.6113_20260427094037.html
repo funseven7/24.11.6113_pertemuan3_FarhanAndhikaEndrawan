@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenge_NIM_Lengkap_Anda</title>
+    <style>
+        /* 1. Global Reset (Sesuai Praktikum 3.4) */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+
+        /* Judul H1 sesuai instruksi nomor 1 */
+        h1 {
+            margin-bottom: 20px;
+            font-size: 24px;
+        }
+
+        /* 2. Container Utama */
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 0 auto;
+            border: 2px solid #333;
+            background-color: #fff;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* 3. Header / Banner */
+        header {
+            background-color: #58a6c1; /* Warna biru muda banner */
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            position: relative;
+        }
+
+        /* Simulasi Gambar Banner jika tidak ada file-nya */
+        header::after {
+            content: "WEB DEVELOPMENT";
+            font-size: 45px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            color: #ffcc00; /* Warna kuning teks */
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        /* 4. Navigasi - Menggunakan Flexbox (Hint a) */
+        nav {
+            background-color: #999;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: flex-end; /* Menu di kanan */
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* 5. Layout Content - Dua Kolom Flexbox (Hint b) */
+        .content {
+            display: flex;
+            width: 100%;
+        }
+
+        /* Kolom Kiri: Biodata */
+        .sidebar-biodata {
+            flex: 1; /* Proporsi lebih kecil */
+            background-color: #a8d1d1;
+            padding: 20px;
+            border-right: 1px solid #ccc;
+        }
+
+        .sidebar-biodata h2 {
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        .img-placeholder {
+            width: 180px;
+            height: 180px;
+            background-color: #fff;
+            margin-bottom: 10px;
+            border: 1px solid #999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .img-placeholder img {
+            width: 100%;
+            height: auto;
+        }
+
+        .sidebar-biodata p {
+            font-size: 12px;
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        /* Kolom Kanan: Pengalaman Kerja */
+        main {
+            flex: 2; /* Proporsi lebih besar */
+            padding: 20px;
+            background-color: #ffffff;
+        }
+
+        main h2 {
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        /* Tabel Pengalaman Kerja */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+
+        table th {
+            background-color: #a8d1d1;
+            text-align: left;
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+
+        table td {
+            padding: 10px;
+            border: 1px solid #ddd;
+        }
+
+        /* 6. Footer */
+        footer {
+            background-color: #b3b3b3;
+            text-align: center;
+            padding: 10px;
+            font-size: 11px;
+            color: #333;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Challenge_NIM_Lengkap_Anda</h1>
+
+    <div class="container">
+        <header>
+            </header>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Products</a>
+            <a href="#">Contact</a>
+        </nav>
+
+        <div class="content">
+            <aside class="sidebar-biodata">
+                <h2>Biodata</h2>
+                <div class="img-placeholder">
+                    <img src="https://via.placeholder.com/180x180?text=Snowman+Image" alt="Snowman">
+                </div>
+                <strong>Hello, My name is Snowman</strong>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            </aside>
+
+            <main>
+                <h2>Pengalaman Kerja</h2>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tahun</th>
+                            <th>Pekerjaan</th>
+                            <th>Posisi/Jabatan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>2014</td>
+                            <td>Astra International</td>
+                            <td>Digital Marketer</td>
+                        </tr>
+                        <tr>
+                            <td>2016</td>
+                            <td>Google Asia-Pacific HQ</td>
+                            <td>Public Relations</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </main>
+        </div>
+
+        <footer>
+            Copyright Challenge Pemrograman Web
+        </footer>
+    </div>
+
+</body>
+</html>

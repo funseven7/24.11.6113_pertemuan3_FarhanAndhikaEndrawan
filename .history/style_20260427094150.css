@@ -1,0 +1,145 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+h1 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    border: 2px solid #333;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+
+header {
+    background-color: #58a6c1;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    position: relative;
+}
+
+header::after {
+    content: "WEB DEVELOPMENT";
+    font-size: 45px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #ffcc00;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+
+nav {
+    background-color: #999;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+
+.content {
+    display: flex;
+    width: 100%;
+}
+
+.sidebar-biodata {
+    flex: 1;
+    background-color: #a8d1d1;
+    padding: 20px;
+    border-right: 1px solid #ccc;
+}
+
+.sidebar-biodata h2 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.img-placeholder {
+    width: 180px;
+    height: 180px;
+    background-color: #fff;
+    margin-bottom: 10px;
+    border: 1px solid #999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.img-placeholder img {
+    width: 100%;
+    height: auto;
+}
+
+.sidebar-biodata p {
+    font-size: 12px;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+main {
+    flex: 2;
+    padding: 20px;
+    background-color: #ffffff;
+}
+
+main h2 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+table th {
+    background-color: #a8d1d1;
+    text-align: left;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+
+footer {
+    background-color: #b3b3b3;
+    text-align: center;
+    padding: 10px;
+    font-size: 11px;
+    color: #333;
+}
